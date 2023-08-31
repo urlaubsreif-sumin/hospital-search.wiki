@@ -8,5 +8,6 @@
 * [ ] 최근 검색어 저장
 
 ### Develop things
+* [ ] Jetpack Compose UI
 * [ ] 테스트 코드
-* [ ] DI
+* [ ] Hilt
