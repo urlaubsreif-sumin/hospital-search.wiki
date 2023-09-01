@@ -8,7 +8,7 @@
 * [ ] 병원 '즐겨찾기' 기능
 * [ ] 최근 검색어 저장
 
-### Develop things
+### skills
 * [ ] Jetpack Compose UI
 * [ ] 테스트 코드
 * [ ] Hilt
